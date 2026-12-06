@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Laud</title>
+  <!-- App icon: the letter L (same axes-L as Limes) with a laurel sprig growing out of its corner. laud → laudatur. -->
+  <rect width="512" height="512" rx="112" fill="#10192B"/>
+    <path d="M 150 110 V 362 H 402" fill="none" stroke="#F3EFE6" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(6 -14)">
+    <path d="M206 306 C336 306 404 214 352 112" fill="none" stroke="#F2B544" stroke-width="10" stroke-linecap="round"/>
+    <path d="M0 0 C20.2 -21.6 51.8 -18.4 72.0 0 C51.8 18.4 20.2 21.6 0 0Z" transform="translate(256.8 300.8) rotate(-60.2)" fill="#F2B544"/>
+    <path d="M0 0 C20.2 -21.6 51.8 -18.4 72.0 0 C51.8 18.4 20.2 21.6 0 0Z" transform="translate(256.8 300.8) rotate(35.8)" fill="#F2B544"/>
+    <path d="M0 0 C18.5 -19.8 47.5 -16.8 66.0 0 C47.5 16.8 18.5 19.8 0 0Z" transform="translate(309.9 280.4) rotate(-78.9)" fill="#F2B544"/>
+    <path d="M0 0 C18.5 -19.8 47.5 -16.8 66.0 0 C47.5 16.8 18.5 19.8 0 0Z" transform="translate(309.9 280.4) rotate(17.1)" fill="#F2B544"/>
+    <path d="M0 0 C16.8 -18.0 43.2 -15.3 60.0 0 C43.2 15.3 16.8 18.0 0 0Z" transform="translate(347.2 247.2) rotate(-101.2)" fill="#F2B544"/>
+    <path d="M0 0 C16.8 -18.0 43.2 -15.3 60.0 0 C43.2 15.3 16.8 18.0 0 0Z" transform="translate(347.2 247.2) rotate(-5.2)" fill="#F2B544"/>
+    <path d="M0 0 C15.1 -16.2 38.9 -13.8 54.0 0 C38.9 13.8 15.1 16.2 0 0Z" transform="translate(367.0 204.2) rotate(-125.8)" fill="#F2B544"/>
+    <path d="M0 0 C15.1 -16.2 38.9 -13.8 54.0 0 C38.9 13.8 15.1 16.2 0 0Z" transform="translate(367.0 204.2) rotate(-29.8)" fill="#F2B544"/>
+    <path d="M0 0 C13.4 -14.4 34.6 -12.2 48.0 0 C34.6 12.2 13.4 14.4 0 0Z" transform="translate(368.0 159.9) rotate(-146.9)" fill="#F2B544"/>
+    <path d="M0 0 C13.4 -14.4 34.6 -12.2 48.0 0 C34.6 12.2 13.4 14.4 0 0Z" transform="translate(368.0 159.9) rotate(-50.9)" fill="#F2B544"/>
+    <path d="M0 0 C14.0 -15.0 36.0 -12.8 50.0 0 C36.0 12.8 14.0 15.0 0 0Z" transform="translate(353.0 117.0) rotate(-117.0)" fill="#F2B544"/>
+    </g>
+</svg>
